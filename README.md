@@ -1,2 +1,3 @@
-# sistema-estoque-cpp-ufersa
-Sistema de gerenciamento de estoque e processamento de pedidos desenvolvido em C++ com persistência em arquivos binários e alocação dinâmica.
+📦 Sistema de Estoque & Pedidos (C++)Este projeto foi desenvolvido como parte dos estudos de Ciência da Computação na UFERSA, focando em sistemas de baixo nível para automação comercial.
+🚀 Destaques Técnicos:Persistência Binária: Implementação de leitura e escrita de dados em arquivos binários (.bin) para preservação do estado do estoque entre execuções.
+Gestão Dinâmica de Memória: Uso de vetores dinâmicos com expansão automática baseada em potências de 2 ($2^n$) para otimização de espaço.CRUD de Produtos: Sistema completo para adicionar, listar e excluir produtos (usando exclusão lógica para integridade de dados).Processamento de Pedidos: Geração automática de recibos formatados em arquivos .nfc, incluindo cálculo de descontos e validação rigorosa de estoque.
